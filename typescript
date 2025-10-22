@@ -1,0 +1,15 @@
+Bridger Alan Coombs — SDS 510 Bash Transcript
+Script started on Wed Oct 22 22:27:30 2025
+[1m[7m%[27m[1m[0m                                                                                ]7;file://Bridgers-MacBook-Air-2.local/Users/bridgercoombs/Desktop/sds510[0m[27m[24m[J(base) bridgercoombs@Bridgers-MacBook-Air-2 sds510 % [K[?2004h[7mtar -xzf log.tar.gz[27m
+[7mgrep "education.*\.txt" log.csv > access_records.txt[27m[K
+[7mls[27m[K[A[A[51C[27mt[27ma[27mr[27m [27m-[27mx[27mz[27mf[27m [27ml[27mo[27mg[27m.[27mt[27ma[27mr[27m.[27mg[27mz[1B[27mg[27mr[27me[27mp[27m [27m"[27me[27md[27mu[27mc[27ma[27mt[27mi[27mo[27mn[27m.[27m*[27m\[27m.[27mt[27mx[27mt[27m"[27m [27ml[27mo[27mg[27m.[27mc[27ms[27mv[27m [27m>[27m [27ma[27mc[27mc[27me[27ms[27ms[27m_[27mr[27me[27mc[27mo[27mr[27md[27ms[27m.[27mt[27mx[27mt[1B[27ml[27ms[?2004l
+access_records.txt	log.tar.gz
+log.csv			typescript
+[1m[7m%[27m[1m[0m                                                                                ]7;file://Bridgers-MacBook-Air-2.local/Users/bridgercoombs/Desktop/sds510[0m[27m[24m[J(base) bridgercoombs@Bridgers-MacBook-Air-2 sds510 % [K[?2004heexit[?2004l
+
+Saving session...
+...copying shared history...
+...saving history...truncating history files...
+...completed.
+
+Script done on Wed Oct 22 22:28:11 2025
